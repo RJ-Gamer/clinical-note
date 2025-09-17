@@ -1,0 +1,5 @@
+{
+  "name": "Clinical NLP Analysis Pipeline",
+  "description": "An interactive web application to process and analyze clinical notes using a simulated NLP pipeline. Supports tasks like PHI removal, Named Entity Recognition, sentiment analysis, and more.",
+  "requestFramePermissions": []
+}
